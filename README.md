@@ -82,3 +82,24 @@
 
 - 🧠 [multimodal-signal-toolkit](https://github.com/your-org/multimodal-signal-toolkit)  
   支持 EEG / ECG / EMG / PPG 等生理信号的预处理、特征提取与可视化工具箱
+
+---
+
+## 📬 联系我们 · Contact
+
+- 🌐 公司官网：<https://breo.com>
+- 🧪 技术合作 / 联合研发：<biangl@breo.com>
+- 🐙 GitHub 组织：<https://github.com/breo-research>
+
+> 如需内部协作、私有仓库或 NDA 项目，请通过邮件与我们建立联系渠道。
+
+---
+
+## 🧭 愿景 · Vision
+
+> 技术向内理解身体，产品向外改善生活。  
+> 用可感知、可解释、可干预的系统，构建下一代健康科技基础设施。
+
+<p align="center">
+  <sub>Made with ❤️ by <a href="https://github.com/breo-research">@breo-research</a></sub>
+</p>
